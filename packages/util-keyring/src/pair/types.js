@@ -6,5 +6,6 @@
 import type { KeyringPair$Meta } from '../types';
 
 export type PairState = {
+  address: string,
   meta: KeyringPair$Meta
 };
