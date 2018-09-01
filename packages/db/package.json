@@ -1,0 +1,39 @@
+{
+  "name": "@polkadot/db",
+  "version": "0.29.0",
+  "description": "Implementation of a basic sync in-memory and on-disk databases with overlays",
+  "main": "index.js",
+  "keywords": [
+    "Polkadot"
+  ],
+  "author": "Jaco Greeff <jacogr@gmail.com>",
+  "maintainers": [
+    "Jaco Greeff <jacogr@gmail.com>"
+  ],
+  "contributors": [],
+  "license": "ISC",
+  "engines": {
+    "node": ">=6.4"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/polkadot-js/common.git"
+  },
+  "bugs": {
+    "url": "https://github.com/polkadot-js/common/issues"
+  },
+  "homepage": "https://github.com/polkadot-js/common/tree/master/packages/db#readme",
+  "dependencies": {
+    "@babel/runtime": "^7.0.0-rc.1",
+    "@polkadot/util": "^0.29.0",
+    "@types/mkdirp": "^0.5.2",
+    "lru_map": "^0.3.3",
+    "mkdirp": "^0.5.1",
+    "nosql-leveldb": "^3.0.1",
+    "snappy": "^6.0.4"
+  }
+}
