@@ -3,7 +3,6 @@
 
 import { detectPackage } from '@polkadot/util';
 
-import packageJson from './package.json';
+import packageInfo from './package-info.json';
 
-// eslint-disable-next-line @typescript-eslint/no-var-requires
-detectPackage(packageJson, typeof __dirname !== 'undefined' && __dirname);
+detectPackage(packageInfo, typeof __dirname !== 'undefined' && __dirname);
