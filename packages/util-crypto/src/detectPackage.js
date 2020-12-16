@@ -1,8 +1,10 @@
 // Copyright 2017-2020 @polkadot/util-crypto authors & contributors
 // SPDX-License-Identifier: Apache-2.0
 
-import { detectPackage } from '@polkadot/util';
+const util = require('@polkadot/util');
 
-import packageInfo from './package-info.json';
+const packageInfo = require('./package-info.json');
 
-detectPackage(packageInfo, typeof __dirname !== 'undefined' && __dirname);
+util.detectPackage(packageInfo, typeof __dirname !== 'undefined' && __dirname);
+
+exports.packageInfo = packageInfo;
