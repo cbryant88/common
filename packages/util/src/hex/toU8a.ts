@@ -31,15 +31,15 @@ export function hexToU8a (_value?: HexString | string | null, bitLength = -1): U
 
   const value = hexStripPrefix(_value);
   const valLength = value.length / 2;
-  const bufLength = Math.ceil(
+  const resultLength = Math.ceil(
     bitLength === -1
       ? valLength
       : bitLength / 8
   );
-  const result = new Uint8Array(bufLength);
-  const offset = Math.max(0, bufLength - valLength);
+  const result = new Uint8Array(resultLength);
+  const offset = Math.max(0, resultLength - valLength);
 
-  for (let index = 0; index < bufLength; index++) {
+  for (let index = 0; index < resultLength; index++) {
     result[index + offset] = parseInt(value.substr(index * 2, 2), 16);
   }
 

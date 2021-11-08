@@ -18,11 +18,19 @@ describe('hexToU8a', (): void => {
     );
   });
 
-  it('returns a Uint8Array with the correct values (bitLengfth)', (): void => {
+  it('returns a Uint8Array with the correct values (bitLength > provided)', (): void => {
     expect(
       hexToU8a('0x80000a', 32)
     ).toEqual(
       new Uint8Array([0, 128, 0, 10])
+    );
+  });
+
+  it('returns a Uint8Array with the correct values (bitLength < provided)', (): void => {
+    expect(
+      hexToU8a('0x80000a', 16)
+    ).toEqual(
+      new Uint8Array([128, 0])
     );
   });
 
